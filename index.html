@@ -38,7 +38,7 @@
   <link rel="stylesheet"
     href="https://fonts.googleapis.com/css2?family=Outfit:wght@400;500;600;700;800&family=Plus+Jakarta+Sans:wght@300;400;500;600;700&display=swap">
   <!-- ?v= makes browsers fetch fresh copies: change it (here and on script.js) whenever styles.css or script.js changes -->
-  <link rel="stylesheet" href="styles.css?v=20261117">
+  <link rel="stylesheet" href="styles.css?v=20261214">
   <!-- Icons load without blocking first paint -->
   <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css" media="print"
     onload="this.media='all'">
@@ -83,6 +83,18 @@
         "name": "Lieven Vandersypen",
         "url": "https://learningforlife.tudelft.nl/instructors/lieven-vandersypen/",
         "affiliation": { "@type": "EducationalOrganization", "name": "Delft University of Technology" }
+      },
+      {
+        "@type": "Person",
+        "name": "Yuto Moritake",
+        "url": "https://www.moritake.iis.u-tokyo.ac.jp/index_e.html",
+        "affiliation": { "@type": "EducationalOrganization", "name": "The University of Tokyo" }
+      },
+      {
+        "@type": "Person",
+        "name": "Hoon Hahn Yoon",
+        "url": "https://sites.google.com/view/q-mind-lab",
+        "affiliation": { "@type": "EducationalOrganization", "name": "Gwangju Institute of Science and Technology" }
       }
     ],
     "organizer": {
@@ -428,7 +440,7 @@
     </div>
   </section>
 
-  <!-- Plenary Speakers. Four plenaries, some shared with Transducers 2027; keep this in step with
+  <!-- Plenary and Invited Speakers. Four plenaries, some shared with Transducers 2027; keep those in step with
        https://transducers-eurosensors2027.org/program/speakers.html -->
   <section class="speakers-section" id="speakers">
     <div class="container">
@@ -479,6 +491,72 @@
         <i class="fa-solid fa-circle-info"></i> Plenary talks are open to attendees of both OMN 2027 and Transducers
         2027.
       </p>
+
+      <!-- Invited Speakers: talk title, bio, photo and lab website as each speaker sent them to the chairs -->
+      <div class="invited-speakers" id="invited-speakers">
+        <div class="section-header">
+          <div class="section-tag"><i class="fa-solid fa-chalkboard-user"></i> Invited Talks</div>
+          <h3 class="section-title">Invited <span class="gradient-text">Speakers</span></h3>
+          <p class="section-subtitle">More invited speakers will be announced.</p>
+        </div>
+
+        <div class="speakers-grid speakers-grid--invited">
+          <article class="speaker-card speaker-card--invited">
+            <img class="speaker-photo" src="images/web/Moritake_Yuto-400.webp" width="100" height="100"
+              loading="lazy" decoding="async" alt="Yuto Moritake">
+            <span class="speaker-badge">Invited Speaker</span>
+            <h4 class="speaker-name">
+              <a href="https://www.moritake.iis.u-tokyo.ac.jp/index_e.html" target="_blank" rel="noopener">Yuto Moritake</a>
+            </h4>
+            <p class="speaker-affiliation">Institute of Industrial Science, The University of Tokyo, Japan</p>
+            <p class="speaker-talk">Topological and Non-Hermitian Photonics Using Nanophotonic Structures</p>
+            <details class="speaker-bio">
+              <summary>Biography <i class="fa-solid fa-chevron-down"></i></summary>
+              <p>
+                Yuto Moritake is an Associate Professor at the Institute of Industrial Science, The University of
+                Tokyo, Japan. Moritake's research interests include nanophotonics, meta-optics, topological photonics,
+                and non-Hermitian photonics. The group focuses on the experimental investigation of novel optical
+                phenomena in artificially designed nanophotonic structures, including photonic crystals and
+                metasurfaces.
+              </p>
+            </details>
+            <a class="btn btn-secondary speaker-link" href="https://www.moritake.iis.u-tokyo.ac.jp/index_e.html" target="_blank"
+              rel="noopener"><i class="fa-solid fa-flask"></i> Lab Website</a>
+          </article>
+
+          <article class="speaker-card speaker-card--invited">
+            <img class="speaker-photo" src="images/web/Yoon_Hoon_Hahn-400.webp" width="100" height="100"
+              loading="lazy" decoding="async" alt="Hoon Hahn Yoon">
+            <span class="speaker-badge">Invited Speaker</span>
+            <h4 class="speaker-name">
+              <a href="https://sites.google.com/view/q-mind-lab" target="_blank" rel="noopener">Hoon Hahn Yoon</a>
+            </h4>
+            <p class="speaker-affiliation">Gwangju Institute of Science and Technology, South Korea</p>
+            <p class="speaker-talk">Active-Pixel Tunable Spectral Sensor Arrays for On-Chip Spectral Vision</p>
+            <details class="speaker-bio">
+              <summary>Biography <i class="fa-solid fa-chevron-down"></i></summary>
+              <p>
+                Hoon Hahn Yoon is an assistant professor at the Department of Semiconductor Engineering, Gwangju
+                Institute of Science and Technology, and leads the Quantum Materials Interfaces and Nano Devices
+                Laboratory. He earned his B.S. in 2014, graduating as valedictorian, and his Ph.D. in physics in 2020,
+                both from Ulsan National Institute of Science and Technology. He held a research internship at the
+                Korea Research Institute of Standards and Science and a postdoctoral fellowship in the Photonics Group
+                at Aalto University. Before joining GIST, he worked as a staff engineer on the process architecture
+                team at the Foundry Business Department, Samsung Electronics. His team explores various quantum
+                materials and the exotic phenomena emerging at their interfaces to design, fabricate, and characterize
+                AI sensors, AI semiconductors, and quantum devices. He serves on the Advisory Panel of Semiconductor
+                Experts for the Honam Region and the Steering Committee of the Advanced AI Semiconductor Fab Center as
+                well as GIST NanoInfra for Compound Semiconductor. His honors include the Global Ph.D. Fellowship from
+                the National Research Foundation of Korea (2015), the Academy Research Fellowship from the Academy of
+                Finland (2022), the 2DM Emerging Young Scientist Award (2025), and the PIERS Young Scientist Award
+                (2026).
+              </p>
+            </details>
+            <a class="btn btn-secondary speaker-link" href="https://sites.google.com/view/q-mind-lab" target="_blank"
+              rel="noopener"><i class="fa-solid fa-flask"></i> Lab Website</a>
+          </article>
+        </div>
+      </div>
     </div>
   </section>
 
@@ -1503,6 +1581,7 @@
             <li><a href="#hero">Home</a></li>
             <li><a href="#about">About OMN</a></li>
             <li><a href="#speakers">Plenary Speakers</a></li>
+            <li><a href="#invited-speakers">Invited Speakers</a></li>
             <li><a href="#topics">Conference Tracks</a></li>
             <li><a href="#timeline">Key Dates</a></li>
             <li><a href="#history">Past Conferences</a></li>
@@ -1573,7 +1652,7 @@
     <span id="toast-text"></span>
   </div>
 
-  <script src="script.js?v=20261117"></script>
+  <script src="script.js?v=20261214"></script>
 </body>
 
 </html>

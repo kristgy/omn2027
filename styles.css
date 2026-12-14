@@ -873,6 +873,73 @@ h1, h2, h3, h4, .font-heading {
   margin-right: 0.35rem;
 }
 
+/* Invited speakers: the plenary card in cyan, with a fold-out biography */
+.invited-speakers {
+  margin-top: 5rem;
+}
+
+/* An opened biography grows only its own card */
+.speakers-grid--invited {
+  align-items: start;
+}
+
+.speaker-card--invited:hover {
+  border-color: var(--border-glow);
+}
+
+.speaker-card--invited .speaker-photo {
+  border-color: var(--accent-cyan);
+  box-shadow: 0 0 25px rgba(56, 189, 248, 0.35);
+}
+
+.speaker-card--invited .speaker-badge {
+  background: rgba(56, 189, 248, 0.12);
+  border-color: rgba(56, 189, 248, 0.3);
+  color: var(--accent-cyan);
+}
+
+.speaker-bio {
+  width: 100%;
+}
+
+.speaker-bio summary {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.45rem;
+  cursor: pointer;
+  list-style: none;
+  color: var(--accent-cyan);
+  font-size: 0.92rem;
+  font-weight: 600;
+}
+
+.speaker-bio summary::-webkit-details-marker {
+  display: none;
+}
+
+.speaker-bio summary i {
+  font-size: 0.75rem;
+  transition: transform var(--transition-fast);
+}
+
+.speaker-bio[open] summary i {
+  transform: rotate(180deg);
+}
+
+.speaker-bio p {
+  margin-top: 1rem;
+  text-align: left;
+  color: var(--text-secondary);
+  font-size: 0.92rem;
+  line-height: 1.6;
+}
+
+.speaker-link {
+  margin-top: 1.5rem;
+  font-size: 0.88rem;
+  padding: 0.5rem 1.25rem;
+}
+
 /* Conference Chairs */
 .chairs-grid {
   grid-template-columns: repeat(2, 1fr);
