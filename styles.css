@@ -883,6 +883,13 @@ h1, h2, h3, h4, .font-heading {
   align-items: start;
 }
 
+/* A lone card on the last row sits centred rather than in the left column */
+.speakers-grid > :last-child:nth-child(odd) {
+  grid-column: 1 / -1;
+  justify-self: center;
+  width: calc((100% - 2rem) / 2);
+}
+
 .speaker-card--invited:hover {
   border-color: var(--border-glow);
 }
@@ -1730,6 +1737,11 @@ h1, h2, h3, h4, .font-heading {
   .speakers-grid {
     grid-template-columns: 1fr;
     max-width: 520px;
+  }
+
+  .speakers-grid > :last-child:nth-child(odd) {
+    width: auto;
+    justify-self: stretch;
   }
 
   .footer-grid {
